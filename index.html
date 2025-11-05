@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Ardo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul id="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#portofolio">Portofolio</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="main">
+            <h1 class="headings"> Hey, I AM <br> Ardo Dimas</h1>
+            <div class="aturbtn">
+                <button class="btn">
+                    <a href="#contact">Contact Me</a> 
+                </button>
+                <button class="btn">
+                    <a href="https://drive.google.com/file/d/1st3GsWTxYEZnOJwrtCz9_UxbSI_8cDS0/view?usp=drivesdk">Download CV</a>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h1 class="headings">ABOUT ME</h1>
+        <div id="pic">
+            <img src="image/fotoardo2.jpeg">
+            <div id="intro">
+                <h2>GEDE ARDO DIMAS LAKSANA</h2>
+                <p>Mahasiswa S1 Sistem Informasi di Universitas Pendidikan Ganesha yang memiliki passion menjadi Front-End Developer. Selalu terbuka untuk belajar teknologi terbaru dan mengasah skill dalam mendesain website menggunakan HTML, CSS, dan JavaScript.</p>
+                <p>Di luar kampus, saya aktif berolahraga futsal dan gym. Saya juga suka bermain gitar untuk mengisi waktu luang. Saya selalu terbuka untuk proyek dan kolaborasi baru!</p>
+                <div class="biodata">
+                    <p><i class="fa-solid fa-map-location-dot"></i> Singaraja, Bali</p>
+                    <p><i class="fa-solid fa-user"></i> 19 Tahun</p>
+                    <p><i class="fa-solid fa-graduation-cap"></i> Mahasiswa</p>
+                    <p><i class="fa-solid fa-envelope"></i> ardodimas3@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 085138843600</p>
+                    <p><i class="fa-solid fa-calendar"></i> Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portofolio">
+        <h1 class="headings">PORTOFOLIO</h1>
+        <div class="gallery">
+            <img src="image/Screenshot 2024-10-15 162845.png" alt="">
+            <img src="image/Screenshot 2024-10-15 163038.png" alt="">
+            <img src="image/Screenshot 2023-09-10 195400.png" alt="">
+            <img src="image/Screenshot 2024-10-21 081519.png" alt="">
+            <img src="image/Screenshot 2024-10-21 081506.png" alt="">
+            <img src="image/Screenshot 2024-10-21 080643.png" alt="">
+        </div>
+
+    </section>
+
+    <section id="skill">
+        <h1 class="headings">MY SKILL</h1>
+        <div class="row">
+            <div class="box">
+                <h1 class="headings">Website Design</h1>
+                <p>Saya cukup baik di dalan skill ini, sampai saat ini saya akan tetap belajar lebih dalam mengasah skill saya dalam mendesain website terutama dengan mengggunakan HTML, CSS, dan JS.  </p>
+            </div>
+            <div class="box">
+                <h1 class="headings">UI/UX <br> Design</h1>
+                <p>Saya cukup baik di dalan skill ini, sampai saat ini saya akan tetap belajar lebih dalam mengasah skill saya dalam membuat UI/UX suatu sistem</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h1 class="headings">CONTACT</h1>
+        <form id="contact-form" class="form">
+            <input type="text" name="name" id="name" class="input" placeholder="Enter Your Name" required>
+            <input type="email" name="email" id="email" class="input" placeholder="Enter Your Email" required>
+            <textarea name="msg" id="msg" cols="30" rows="10" placeholder="Enter Your Message" required></textarea>
+            <input type="submit" value="SEND" id="send">
+            <div id="form-message" class="form-message"></div>
+        </form>
+        <div class="social-media">
+            <a class="button" href="https://www.instagram.com/ardodimass?igsh=MWJsdHdhbnJtZnd1Zg==" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a class="button" href="https://github.com/ardodimas" target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a class="button" href="https://www.linkedin.com/feed/" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+    </section>
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
